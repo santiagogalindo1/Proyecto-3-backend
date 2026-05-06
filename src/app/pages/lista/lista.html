@@ -1,0 +1,16 @@
+<h1>Lista</h1>
+
+<h1>Lista de items</h1>
+
+<input #txt placeholder="nombre">
+<button (click)="agregar(txt.value); txt.value=''">
+  Agregar
+</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let item of items$ | async">
+    {{ item.nombre }}
+  </li>
+</ul>
